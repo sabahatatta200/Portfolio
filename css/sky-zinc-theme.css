@@ -1176,3 +1176,5 @@ section{scroll-margin-top:86px}
   .hero{padding-top:66px!important}
   section{scroll-margin-top:78px}
 }
+
+html{overflow-x:hidden;overflow-x:clip}
